@@ -18,7 +18,7 @@
         @csrf
         @method('PUT')
 
-        {{-- Partial form — $dosen dikirim otomatis ke _form karena sudah ada di scope view --}}
+        
         @include('dosen._form')
 
         {{-- Tombol --}}

@@ -1,8 +1,4 @@
-{{--
-    Partial form dosen
-    Dipakai oleh: create.blade.php dan edit.blade.php
-    Variabel opsional: $dosen (ada saat edit, tidak ada saat create)
---}}
+
 
 {{-- Tampilkan error validasi --}}
 @if ($errors->any())

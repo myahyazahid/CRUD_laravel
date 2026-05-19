@@ -37,6 +37,14 @@
                     class="hover:text-blue-200 transition {{ request()->routeIs('mata_kuliah.*') ? 'border-b-2 border-white pb-0.5' : '' }}">
                     Mata Kuliah
                 </a>
+
+                <form action="{{ route('logout') }}" method="POST">
+                    @csrf
+                    <button type="submit"
+                        class="bg-red-500 hover:bg-red-600 text-white text-sm px-3 py-1.5 rounded-md transition">
+                        Logout
+                    </button>
+                </form>
             </div>
 
         </div>

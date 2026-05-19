@@ -40,7 +40,7 @@ Route::middleware('auth')->group(function () {
          ->name('mahasiswa.import.form');
     Route::post('mahasiswa-import', [MahasiswaController::class, 'importCsv'])
          ->name('mahasiswa.import');
-
+Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
     // Download template CSV
     Route::get('mahasiswa-template', function () {
         $headers = [
